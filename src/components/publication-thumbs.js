@@ -1,4 +1,4 @@
-function Tile({ index, href, title, img }) {
+function Tile({ index, href, title, summary, img }) {
   const label = title ?? `Publication ${index + 1}`;
 
   const thumbnail = (
@@ -21,9 +21,12 @@ function Tile({ index, href, title, img }) {
   );
 
   const titleEl = (
-    <p className="px-4 py-3 text-sm font-medium text-muted group-hover:text-ink">
-      {label}
-    </p>
+    <div className="px-4 py-3 text-muted group-hover:text-ink">
+      <p className="text-sm font-medium">{label}</p>
+      {summary ? (
+        <p className="mt-2 text-sm leading-relaxed">{summary}</p>
+      ) : null}
+    </div>
   );
 
   if (href) {
@@ -55,7 +58,7 @@ export default function PublicationThumbs({ count = 8, items, cols }) {
   return (
     <div className={`grid gap-4 ${gridClass}`}>
       {entries.map((entry, i) => (
-        <Tile key={i} index={i} href={entry.href} title={entry.title} img={entry.img} />
+        <Tile key={i} index={i} href={entry.href} title={entry.title} summary={entry.summary} img={entry.img} />
       ))}
     </div>
   );
