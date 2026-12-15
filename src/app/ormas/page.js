@@ -181,9 +181,9 @@ export default function Ormas() {
           </div>
         </summary>
         <div className="mt-1 rounded-lg border border-stellar/20 bg-space/20 px-6 py-8">
-          <div className="w-2/3 mx-auto">
+          <div className="w-full">
           <PublicationThumbs
-            cols={2}
+            cols={3}
             items={[
               {
                 img: "/thumbnail/zams-2026.webp",

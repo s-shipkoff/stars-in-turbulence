@@ -51,7 +51,7 @@ export default function PublicationThumbs({ count = 8, items, cols }) {
     items ?? Array.from({ length: count }, () => ({ href: undefined }));
 
   const gridClass =
-    cols === 3 ? "grid-cols-3" :
+    cols === 3 ? "grid-cols-1 md:grid-cols-3" :
     cols === 2 ? "grid-cols-2" :
     "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4";
 
