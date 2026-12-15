@@ -186,6 +186,13 @@ export default function Ormas() {
             cols={2}
             items={[
               {
+                img: "/thumbnail/zams-2026.webp",
+                href: "https://arxiv.org/abs/2610.31482",
+                title: "Slow Massive-Star Formation and the O-Star ZAMS Deficit",
+                summary:
+                  "The observed O-star ZAMS deficit is explained if massive stars grow over Myr timescales and become optically visible on a birthline displaced from the standard ZAMS.",
+              },
+              {
                 img: "/thumbnail/2026-06v2.png",
                 href: "https://ui.adsabs.harvard.edu/abs/2026ApJ..1003L..38P/abstract",
                 title: "Compact H II Regions as Clocks of Massive-star Formation: Evidence for Long Formation Timescales",
